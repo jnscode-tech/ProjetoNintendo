@@ -1,22 +1,57 @@
-body{
-margin: 0;
-font-family: Arial, Helvetica, sans-serif;
-color: #333;
-}
-header{
-    text-align: center;
-}
-header h1{
-    color:rgb(155, 20, 20);
-    text-align: center;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
+body{
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+header{
+    margin: 0;
+    text-align: center;
+    background-color: red;
+    color: white;
+    padding: 20px 0;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.logo img{
+    width: 120px;
+    margin-top: 10px;
+}
+.logo h1{
+    font-size: 28px;
+    font-weight: bold;
+}
+main {
+    padding: 40px 10%;
+}
+.hero{
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin-bottom: 50px;
+}
 .hero h2{
     font-size: 28px;
     color:blue;
+    margin-bottom: 15px;
+}
+.hero p{
+    text-align: justify;
+    font-size: 16px;
 }
 .hero-cards h3{
-    font-size: 28px;
+    font-size: 36px;
     color:rgb(255, 0, 0);
     text-align: center;
 
@@ -31,7 +66,9 @@ header h1{
 .cards h3{
     color: rgb(11, 30, 199);
     text-align: center;
-
+    font-size: 26px;
+    padding-bottom: 5px;
+    border-bottom: 3px solid #e60012; /* aqui é para fazer a linha abaixo do nome Zelda, Mario Kart e Donkey Kong  */
 }
 .card{
 
@@ -40,4 +77,12 @@ header h1{
     padding: 20px;
     border-radius: 12px;
     box-shadow: 0 0 10px rgba(29, 34, 112, 0.3);
+}
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+    font-size: 0.9rem;
 }
